@@ -35,5 +35,20 @@ export function useBoard() {
     setAttempt(attempt + 1)
   }
 
-  return { loadStatus, users, tasks, retry }
+    function toggleSubtask(taskId: number, subtaskId: number) {
+    setTasks((current) =>
+      current.map((task) =>
+        task.id === taskId
+          ? {
+              ...task,
+              subtasks: task.subtasks.map((subtask) =>
+                subtask.id === subtaskId ? { ...subtask, isDone: !subtask.isDone } : subtask,
+              ),
+            }
+          : task,
+      ),
+    )
+  }
+
+return { loadStatus, users, tasks, retry, toggleSubtask }
 }
