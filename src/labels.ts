@@ -9,6 +9,11 @@ export const STATUS_LABELS: Record<Status, string> = {
   done: 'Done',
 }
 
+export const MOVE_LABELS = {
+  in_progress: "In Progress'e taşı",
+  done: "Done'a taşı",
+}
+
 export const PRIORITIES: Priority[] = ['high', 'medium', 'low']
 
 export const PRIORITY_LABELS: Record<Priority, string> = {

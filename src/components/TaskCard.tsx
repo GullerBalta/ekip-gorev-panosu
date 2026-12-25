@@ -1,17 +1,21 @@
 import { formatDate, getToday } from '../dates'
-import { PRIORITY_LABELS } from '../labels'
-import { isOverdue } from '../taskRules'
+import { MOVE_LABELS, PRIORITY_LABELS } from '../labels'
+import { getMoveBlockReason, getNextStatus, isOverdue } from '../taskRules'
 import type { Task } from '../types'
 
 interface TaskCardProps {
   task: Task
   assigneeName: string
   onToggleSubtask: (taskId: number, subtaskId: number) => void
+  onMove: (task: Task) => void
 }
 
-export function TaskCard({ task, assigneeName, onToggleSubtask }: TaskCardProps) {
+export function TaskCard({ task, assigneeName, onToggleSubtask, onMove }: TaskCardProps) {
   const overdue = isOverdue(task, getToday())
   const doneCount = task.subtasks.filter((subtask) => subtask.isDone).length
+  const nextStatus = getNextStatus(task.status)
+  const blockReason = getMoveBlockReason(task)
+  const reasonId = `block-reason-${task.id}`
 
   return (
     <li className={overdue ? 'card card-overdue' : 'card'}>
@@ -46,6 +50,23 @@ export function TaskCard({ task, assigneeName, onToggleSubtask }: TaskCardProps)
             ))}
           </ul>
         </details>
+      )}
+
+      {nextStatus && (
+        <div className="card-move">
+          {/* disabled yerine aria-disabled: klavyeyle düğmeye gelen kişi nedenini öğrenebilsin. */}
+          <button
+            type="button"
+            className="move-button"
+            aria-label={`${MOVE_LABELS[nextStatus]}: ${task.title}`}
+            aria-disabled={blockReason !== null}
+            aria-describedby={blockReason ? reasonId : undefined}
+            onClick={() => onMove(task)}
+          >
+            {MOVE_LABELS[nextStatus]}
+          </button>
+          {blockReason && <span id={reasonId}>{blockReason}</span>}
+        </div>
       )}
     </li>
   )

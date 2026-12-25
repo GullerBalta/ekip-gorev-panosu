@@ -2,7 +2,7 @@ import { Board } from './components/Board'
 import { useBoard } from './hooks/useBoard'
 
 function App() {
-  const { loadStatus, users, tasks, retry, toggleSubtask } = useBoard()
+  const { loadStatus, users, tasks, retry, toggleSubtask, changeStatus, addTask } = useBoard()
 
   return (
     <main>
@@ -24,7 +24,13 @@ function App() {
       )}
 
       {loadStatus === 'ready' && (
-        <Board tasks={tasks} users={users} onToggleSubtask={toggleSubtask} />
+        <Board
+          tasks={tasks}
+          users={users}
+          onToggleSubtask={toggleSubtask}
+          onChangeStatus={changeStatus}
+          onAddTask={addTask}
+        />
       )}
     </main>
   )

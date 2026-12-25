@@ -1,27 +1,82 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { EMPTY_FILTERS, filterTasks } from '../filters'
 import { STATUSES, STATUS_LABELS } from '../labels'
-import { compareByDueDate } from '../taskRules'
-import type { Task, User } from '../types'
+import type { NewTask } from '../newTask'
+import { compareByDueDate, getMoveBlockReason, getNextStatus } from '../taskRules'
+import type { Status, Task, User } from '../types'
 import { FilterBar } from './FilterBar'
 import { TaskCard } from './TaskCard'
+import { TaskForm } from './TaskForm'
+
+const NOTICE_DURATION_MS = 5000
 
 interface BoardProps {
   tasks: Task[]
   users: User[]
   onToggleSubtask: (taskId: number, subtaskId: number) => void
+  onChangeStatus: (taskId: number, status: Status) => void
+  onAddTask: (newTask: NewTask) => void
 }
 
-export function Board({ tasks, users, onToggleSubtask }: BoardProps) {
+export function Board({ tasks, users, onToggleSubtask, onChangeStatus, onAddTask }: BoardProps) {
   const [filters, setFilters] = useState(EMPTY_FILTERS)
+  const [isFormOpen, setIsFormOpen] = useState(false)
+  const [notice, setNotice] = useState('')
+  const newTaskButtonRef = useRef<HTMLButtonElement>(null)
+
   const visibleTasks = filterTasks(tasks, filters).sort(compareByDueDate)
+
+  useEffect(() => {
+    if (notice === '') return
+    const timer = setTimeout(() => setNotice(''), NOTICE_DURATION_MS)
+    return () => clearTimeout(timer)
+  }, [notice])
 
   function getAssigneeName(assigneeId: number | null) {
     return users.find((user) => user.id === assigneeId)?.name ?? 'Atanmamış'
   }
 
+  function handleMove(task: Task) {
+    const nextStatus = getNextStatus(task.status)
+    if (nextStatus === null) return
+
+    const blockReason = getMoveBlockReason(task)
+    if (blockReason) {
+      setNotice(`“${task.title}” taşınamadı: ${blockReason}.`)
+      return
+    }
+
+    onChangeStatus(task.id, nextStatus)
+    setNotice(`“${task.title}” ${STATUS_LABELS[nextStatus]} sütununa taşındı.`)
+  }
+
+  function closeForm() {
+    setIsFormOpen(false)
+    newTaskButtonRef.current?.focus()
+  }
+
+  function handleAddTask(newTask: NewTask) {
+    onAddTask(newTask)
+    // Açık bir filtre yeni görevi gizleyebilir.
+    setFilters(EMPTY_FILTERS)
+    setNotice(`“${newTask.title}” To Do sütununa eklendi.`)
+    closeForm()
+  }
+
   return (
     <>
+      <button
+        ref={newTaskButtonRef}
+        type="button"
+        className="new-task-button"
+        aria-expanded={isFormOpen}
+        onClick={() => setIsFormOpen(true)}
+      >
+        + Yeni görev
+      </button>
+
+      {isFormOpen && <TaskForm users={users} onSubmit={handleAddTask} onCancel={closeForm} />}
+
       <FilterBar filters={filters} users={users} onChange={setFilters} />
 
       {visibleTasks.length === 0 ? (
@@ -49,6 +104,7 @@ export function Board({ tasks, users, onToggleSubtask }: BoardProps) {
                       task={task}
                       assigneeName={getAssigneeName(task.assigneeId)}
                       onToggleSubtask={onToggleSubtask}
+                      onMove={handleMove}
                     />
                   ))}
                 </ul>
@@ -57,6 +113,11 @@ export function Board({ tasks, users, onToggleSubtask }: BoardProps) {
           })}
         </div>
       )}
+
+      {/* Ekran okuyucu değişikliği duyurabilsin diye kutu her zaman sayfada durur. */}
+      <div className="notice" role="status">
+        {notice}
+      </div>
     </>
   )
 }
