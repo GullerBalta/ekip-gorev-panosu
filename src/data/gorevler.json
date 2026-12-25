@@ -1,0 +1,4321 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ayşe",
+      "role": "Yönetici"
+    },
+    {
+      "id": 2,
+      "name": "Mehmet",
+      "role": "Üye"
+    },
+    {
+      "id": 3,
+      "name": "Zeynep",
+      "role": "Üye"
+    },
+    {
+      "id": 4,
+      "name": "Can",
+      "role": "Üye"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Bildirim listesi: kod tekrarını azalt",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2026-12-29",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 101,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 102,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 103,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 104,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Ödeme formu: boş durum tasarımını ekle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-31",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 3,
+      "title": "Arama sonuçları: mobil görünümü düzelt",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2026-12-19",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 4,
+      "title": "Arama sonuçları: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-02-11",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 401,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 402,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 403,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 404,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Profil sayfası: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-02-09",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 6,
+      "title": "Arama sonuçları: boş durum tasarımını ekle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-02-03",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 7,
+      "title": "Dosya yükleme: kod tekrarını azalt ve bu çalışma sırasında daha önce müşteriden gelen bütün geri bildirimleri tek tek gözden geçirip gerekli görülen düzeltmeleri aynı sürüme yetişecek şekilde planla",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2027-01-13",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 701,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 704,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 705,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Kullanıcı listesi: hata mesajlarını düzenle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-02-04",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 9,
+      "title": "Ödeme formu: mobil görünümü düzelt",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-13",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 10,
+      "title": "Dosya yükleme: erişilebilirlik kontrolünü yap",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-27",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 11,
+      "title": "Dosya yükleme: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2026-12-12",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 12,
+      "title": "Dosya yükleme: metinlerini güncelle",
+      "assigneeId": null,
+      "priority": "medium",
+      "dueDate": null,
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 1201,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 1202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 1203,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 1204,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Dosya yükleme: kod tekrarını azalt",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-09",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 1301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 1302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Ayarlar menüsü: yükleme süresini iyileştir",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2026-12-26",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 15,
+      "title": "Bildirim listesi: metinlerini güncelle",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-01",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 16,
+      "title": "Giriş ekranı: metinlerini güncelle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-02-02",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 1601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 1602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 1603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 1604,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 1605,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Kullanıcı listesi: metinlerini güncelle",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-02-03",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 18,
+      "title": "Profil sayfası: hata mesajlarını düzenle",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2026-12-28",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 1801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 1802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 1803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Rapor ekranı: kod tekrarını azalt",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-02-03",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 1901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 1902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 1903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 1904,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Ayarlar menüsü: mobil görünümü düzelt",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-22",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 2001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 2002,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Arama sonuçları: kod tekrarını azalt",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-17",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 22,
+      "title": "Rapor ekranı: metinlerini güncelle",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-02-11",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 2201,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 2202,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 2203,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Ayarlar menüsü: yükleme süresini iyileştir",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": null,
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 2301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 2302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 2303,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Profil sayfası: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-15",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 2401,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 2402,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Kullanıcı listesi: erişilebilirlik kontrolünü yap",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-02-13",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 2501,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 2502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 2503,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Dosya yükleme: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-08",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 2601,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 2602,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 2603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Kullanıcı listesi: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2026-12-18",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 28,
+      "title": "Rapor ekranı: mobil görünümü düzelt",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-01-31",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 2801,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 2802,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 2803,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 2804,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Ayarlar menüsü: kod tekrarını azalt",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2026-12-19",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 30,
+      "title": "Takvim görünümü: hata mesajlarını düzenle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-22",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 31,
+      "title": "Ödeme formu: kod tekrarını azalt",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2026-12-10",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 32,
+      "title": "Profil sayfası: filtre seçeneklerini ekle",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-02-07",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 3201,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 3202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 3203,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 3204,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 3205,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Rapor ekranı: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2026-12-23",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 3301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 3302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "https://ornek.example/raporlar/2026/aralik/cok-uzun-ve-bosluk-icermeyen-bir-baglanti-adresi-incelenecek",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-29",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 3401,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 3402,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 3403,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 3404,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Rapor ekranı: filtre seçeneklerini ekle",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2026-12-21",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 3501,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 3502,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 3503,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 3504,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Rapor ekranı: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-02-12",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 3601,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 3602,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 3603,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Giriş ekranı: kod tekrarını azalt",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-01-27",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 3701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 3702,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 3703,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 3704,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 3705,
+          "title": "Dokümanı güncelle",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Giriş ekranı: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-18",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 3801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 3802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 3803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Ayarlar menüsü: kod tekrarını azalt",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-27",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 3901,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 3902,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 3903,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 3904,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Ödeme formu: testlerini yaz",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-13",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 4001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 4002,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 4003,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 4004,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Giriş ekranı: boş durum tasarımını ekle",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-02-07",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 4101,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 4102,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 4103,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 4104,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 4105,
+          "title": "Dokümanı güncelle",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Giriş ekranı: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-01-01",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 4201,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 4202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 4203,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 4204,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Ödeme formu: hata mesajlarını düzenle",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2026-12-16",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 4301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 4302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 4303,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 4304,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Profil sayfası: metinlerini güncelle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-26",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 45,
+      "title": "Takvim görünümü: metinlerini güncelle",
+      "assigneeId": null,
+      "priority": "low",
+      "dueDate": "2027-02-02",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 4501,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 4502,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Giriş ekranı: erişilebilirlik kontrolünü yap",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-01",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 47,
+      "title": "Ödeme formu: testlerini yaz",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-01-27",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 4701,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 4702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Ayarlar menüsü: metinlerini güncelle",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-30",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 4801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 4802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 4803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Rapor ekranı: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-19",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 4901,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 4902,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 4903,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 4904,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 4905,
+          "title": "Dokümanı güncelle",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Bildirim listesi: erişilebilirlik kontrolünü yap",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-02-02",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 5001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 5002,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 5003,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 5004,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Arama sonuçları: filtre seçeneklerini ekle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-01-12",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 5101,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 5102,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 5103,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 5104,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 5105,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Bildirim listesi: metinlerini güncelle",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2026-12-07",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 53,
+      "title": "Ödeme formu: metinlerini güncelle",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-25",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 54,
+      "title": "Kullanıcı listesi: metinlerini güncelle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-22",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 5401,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 5402,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 5403,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 5404,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Ayarlar menüsü: hata mesajlarını düzenle",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2026-12-24",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 56,
+      "title": "Arama sonuçları: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2027-01-17",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 5601,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 5602,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 5603,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Rapor ekranı: erişilebilirlik kontrolünü yap",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-26",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 5701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 5702,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 5703,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 5704,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Bildirim listesi: testlerini yaz ve bu çalışma sırasında daha önce müşteriden gelen bütün geri bildirimleri tek tek gözden geçirip gerekli görülen düzeltmeleri aynı sürüme yetişecek şekilde planla",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-02-05",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 5801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 5802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Profil sayfası: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-14",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 5901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 5902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 5903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 5904,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 5905,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Kullanıcı listesi: mobil görünümü düzelt",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2026-12-27",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 6001,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 6002,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 6003,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 6004,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Profil sayfası: metinlerini güncelle",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-01-29",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 6101,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 6102,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Kullanıcı listesi: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-05",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 6201,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 6202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 6203,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 6204,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Ödeme formu: mobil görünümü düzelt",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-15",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 64,
+      "title": "Bildirim listesi: mobil görünümü düzelt",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-30",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 65,
+      "title": "Arama sonuçları: filtre seçeneklerini ekle",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-18",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 66,
+      "title": "Giriş ekranı: hata mesajlarını düzenle",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-02-12",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 6601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 6602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Dosya yükleme: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": null,
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 6701,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 6702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 6703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Ödeme formu: hata mesajlarını düzenle",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-02-02",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 6801,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 6802,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 6803,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 6804,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 6805,
+          "title": "Dokümanı güncelle",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Kullanıcı listesi: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2026-12-31",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 6901,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 6902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Takvim görünümü: filtre seçeneklerini ekle",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2027-01-04",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 7001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 7002,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 7003,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 7004,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Ödeme formu: yükleme süresini iyileştir",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-01-18",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 7101,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 7102,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 7103,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 7104,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Ayarlar menüsü: filtre seçeneklerini ekle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-14",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 7201,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 7202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Ayarlar menüsü: boş durum tasarımını ekle",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2027-02-05",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 7301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 7302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 7303,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 7304,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 7305,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Rapor ekranı: metinlerini güncelle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-16",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 7401,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 7402,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 7403,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 7404,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 7405,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Kullanıcı listesi: hata mesajlarını düzenle",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-02-06",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 7501,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 7502,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 7503,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 7504,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 7505,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Kullanıcı listesi: yükleme süresini iyileştir",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-01-16",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 7601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 7602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 7603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 7604,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Dosya yükleme: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-02-11",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 7701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 7702,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 7703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Bildirim listesi: hata mesajlarını düzenle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-02-09",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 7801,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 7802,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 7803,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Ayarlar menüsü: erişilebilirlik kontrolünü yap",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-25",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 7901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 7902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 7903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 7904,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Arama sonuçları: yükleme süresini iyileştir",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-17",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 8001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 8002,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Arama sonuçları: kod tekrarını azalt",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-07",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 8101,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 8102,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 8103,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 8104,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 8105,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Ödeme formu: metinlerini güncelle",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-01-10",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 8201,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 8202,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 8203,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 8204,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Ayarlar menüsü: testlerini yaz",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-01-15",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 8301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 8302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 8303,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Arama sonuçları: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-21",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 85,
+      "title": "Profil sayfası: mobil görünümü düzelt",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-02",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 8501,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 8502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Profil sayfası: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2026-12-29",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 8601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 8602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 8603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 8604,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 8605,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Arama sonuçları: testlerini yaz",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-01-02",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 88,
+      "title": "Dosya yükleme: metinlerini güncelle",
+      "assigneeId": null,
+      "priority": "high",
+      "dueDate": "2026-12-23",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 8801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 8802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 8803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Takvim görünümü: metinlerini güncelle",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2026-12-21",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 8901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 8902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 8903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 8904,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Takvim görünümü: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-02-15",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 91,
+      "title": "Kullanıcı listesi: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2026-12-14",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 9101,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 9102,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Takvim görünümü: mobil görünümü düzelt",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-02-08",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 93,
+      "title": "Dosya yükleme: mobil görünümü düzelt",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-08",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 9301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 9302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Dosya yükleme: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-02-03",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 9401,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 9402,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 9403,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 9404,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Takvim görünümü: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2026-12-27",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 9501,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 9502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 9503,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Kullanıcı listesi: kod tekrarını azalt",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2026-12-29",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 97,
+      "title": "Bildirim listesi: filtre seçeneklerini ekle",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2026-12-16",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 9701,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 9702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 9703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 9704,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Takvim görünümü: kod tekrarını azalt",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2026-12-08",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 9801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 9802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 9803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Kullanıcı listesi: testlerini yaz",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": null,
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 9901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 9902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 9903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 9904,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 9905,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Bildirim listesi: yükleme süresini iyileştir",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-02-03",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 10001,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 10002,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 10003,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 10004,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Arama sonuçları: yükleme süresini iyileştir",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2026-12-07",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 10101,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 10102,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 10103,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 10104,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Rapor ekranı: hata mesajlarını düzenle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-01-21",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 103,
+      "title": "Arama sonuçları: metinlerini güncelle",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-09",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 104,
+      "title": "Profil sayfası: mobil görünümü düzelt",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2026-12-14",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 10401,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 10402,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 10403,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 10404,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 10405,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "title": "Arama sonuçları: hata mesajlarını düzenle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-25",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 10501,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 10502,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 10503,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 10504,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Profil sayfası: hata mesajlarını düzenle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-11",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 10601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 10602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 10603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Rapor ekranı: kod tekrarını azalt",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-02-05",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 10701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 10702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 10703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 10704,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Giriş ekranı: metinlerini güncelle",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2026-12-24",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 10801,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 10802,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Profil sayfası: yükleme süresini iyileştir",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-09",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 10901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 10902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 10903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 10904,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 10905,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Bildirim listesi: erişilebilirlik kontrolünü yap",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-02-05",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 11001,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 11002,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 11003,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "title": "Ödeme formu: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-02-02",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 11101,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 11102,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 11103,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 11104,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 11105,
+          "title": "Dokümanı güncelle",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Ayarlar menüsü: mobil görünümü düzelt",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-27",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 11201,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 11202,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 11203,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 11204,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 11205,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "title": "Giriş ekranı: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-12",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 114,
+      "title": "Takvim görünümü: yükleme süresini iyileştir",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-01-10",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 115,
+      "title": "Ayarlar menüsü: metinlerini güncelle",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2027-01-13",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 11501,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 11502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Arama sonuçları: erişilebilirlik kontrolünü yap",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-01-09",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 117,
+      "title": "Dosya yükleme: testlerini yaz",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-10",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 11701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 11702,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 11703,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 11704,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "title": "Rapor ekranı: filtre seçeneklerini ekle",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2026-12-09",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 119,
+      "title": "Takvim görünümü: mobil görünümü düzelt",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2027-01-23",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 120,
+      "title": "Rapor ekranı: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2026-12-30",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 12001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 12002,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 12003,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 12004,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 12005,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "title": "Ödeme formu: kullanıcı geri bildirimlerini incele ve bu çalışma sırasında daha önce müşteriden gelen bütün geri bildirimleri tek tek gözden geçirip gerekli görülen düzeltmeleri aynı sürüme yetişecek şekilde planla",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-22",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 12101,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 12102,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 12103,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "title": "Giriş ekranı: hata mesajlarını düzenle",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2027-01-20",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 123,
+      "title": "Kullanıcı listesi: erişilebilirlik kontrolünü yap",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-12",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 12301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 12302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 12303,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 12304,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "title": "Profil sayfası: erişilebilirlik kontrolünü yap",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-01-28",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 125,
+      "title": "Giriş ekranı: mobil görünümü düzelt",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2026-12-17",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 12501,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 12502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 12503,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "title": "Ödeme formu: filtre seçeneklerini ekle",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-01-27",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 127,
+      "title": "Rapor ekranı: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-11",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 128,
+      "title": "Arama sonuçları: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-01-24",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 12801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 12802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 12803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 12804,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "title": "Arama sonuçları: hata mesajlarını düzenle",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-01-03",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 12901,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 12902,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 12903,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "title": "Giriş ekranı: filtre seçeneklerini ekle",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-16",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 13001,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 13002,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "title": "Bildirim listesi: testlerini yaz",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-06",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 13101,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 13102,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 13103,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 13104,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 13105,
+          "title": "Dokümanı güncelle",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "title": "Dosya yükleme: mobil görünümü düzelt",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2026-12-10",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 133,
+      "title": "Dosya yükleme: filtre seçeneklerini ekle",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-01-16",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 13301,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 13302,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 13303,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "title": "Bildirim listesi: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-01-24",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 13401,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 13402,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 13403,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 13404,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "title": "Giriş ekranı: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-19",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 136,
+      "title": "Ödeme formu: boş durum tasarımını ekle",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-02-11",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 13601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 13602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "title": "Dosya yükleme: hata mesajlarını düzenle",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-02-08",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 13701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 13702,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "title": "Bildirim listesi: boş durum tasarımını ekle",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2027-01-22",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 139,
+      "title": "Dosya yükleme: erişilebilirlik kontrolünü yap",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2026-12-27",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 140,
+      "title": "Giriş ekranı: filtre seçeneklerini ekle",
+      "assigneeId": null,
+      "priority": "low",
+      "dueDate": "2026-12-13",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 14001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 14002,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "title": "Bildirim listesi: kod tekrarını azalt",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-01-31",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 14101,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 14102,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "title": "Kullanıcı listesi: filtre seçeneklerini ekle",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2027-01-20",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 14201,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 14202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "title": "Profil sayfası: kod tekrarını azalt",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-02-06",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 144,
+      "title": "Ayarlar menüsü: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-05",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 145,
+      "title": "Takvim görünümü: erişilebilirlik kontrolünü yap",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-30",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 14501,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 14502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 14503,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 14504,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "title": "Bildirim listesi: yükleme süresini iyileştir",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-02-12",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 14601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 14602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 14603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 14604,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 14605,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "title": "Rapor ekranı: boş durum tasarımını ekle",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-01-18",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 14701,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 14702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 14703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 14704,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 14705,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "title": "Kullanıcı listesi: kod tekrarını azalt",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-01-27",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 14801,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 14802,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 14803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 14804,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 14805,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "title": "Giriş ekranı: erişilebilirlik kontrolünü yap",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2026-12-12",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 150,
+      "title": "Takvim görünümü: boş durum tasarımını ekle",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": null,
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 151,
+      "title": "Bildirim listesi: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-01-19",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 152,
+      "title": "Arama sonuçları: metinlerini güncelle",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2027-01-09",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 15201,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 15202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "title": "Ayarlar menüsü: erişilebilirlik kontrolünü yap",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-01-29",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 154,
+      "title": "Bildirim listesi: mobil görünümü düzelt",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-02-10",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 15401,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 15402,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 15403,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 15404,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 15405,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "title": "Takvim görünümü: testlerini yaz",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-01-14",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 156,
+      "title": "Profil sayfası: boş durum tasarımını ekle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-27",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 15601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 15602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "title": "Rapor ekranı: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2026-12-30",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 15701,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 15702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 15703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 15704,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 15705,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "title": "Arama sonuçları: mobil görünümü düzelt",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2026-12-24",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 159,
+      "title": "Ödeme formu: filtre seçeneklerini ekle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-28",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 15901,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 15902,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 15903,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 15904,
+          "title": "Test et",
+          "isDone": true
+        },
+        {
+          "id": 15905,
+          "title": "Dokümanı güncelle",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "title": "Takvim görünümü: hata mesajlarını düzenle",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-02-11",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 161,
+      "title": "Kullanıcı listesi: boş durum tasarımını ekle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-02-07",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 16101,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 16102,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "title": "Profil sayfası: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-24",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 16201,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 16202,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 16203,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        },
+        {
+          "id": 16204,
+          "title": "Test et",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "title": "Rapor ekranı: mobil görünümü düzelt",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2026-12-16",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 16301,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 16302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 16303,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 16304,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 16305,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "title": "Kullanıcı listesi: filtre seçeneklerini ekle",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-01-03",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 16401,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 16402,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 16403,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "title": "Profil sayfası: erişilebilirlik kontrolünü yap",
+      "assigneeId": 3,
+      "priority": "medium",
+      "dueDate": "2026-12-25",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 16501,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 16502,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 16503,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "title": "Giriş ekranı: mobil görünümü düzelt",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-02-06",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 16601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 16602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 16603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 16604,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "title": "Ödeme formu: erişilebilirlik kontrolünü yap",
+      "assigneeId": 2,
+      "priority": "high",
+      "dueDate": "2027-02-12",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 16701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 16702,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 16703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 16704,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "title": "Takvim görünümü: kod tekrarını azalt",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-30",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 16801,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 16802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 16803,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 16804,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "title": "Takvim görünümü: erişilebilirlik kontrolünü yap",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2027-02-14",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 16901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 16902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 16903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 16904,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "title": "Rapor ekranı: hata mesajlarını düzenle",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2026-12-31",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 17001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 17002,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 17003,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 17004,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "title": "Ödeme formu: kod tekrarını azalt",
+      "assigneeId": null,
+      "priority": "high",
+      "dueDate": "2027-02-13",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 172,
+      "title": "Bildirim listesi: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 1,
+      "priority": "low",
+      "dueDate": "2026-12-07",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 17201,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 17202,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 17203,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "title": "Giriş ekranı: kod tekrarını azalt",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2027-02-13",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 174,
+      "title": "Takvim görünümü: testlerini yaz",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-01-16",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 17401,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 17402,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 17403,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "title": "Kullanıcı listesi: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2026-12-26",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 17501,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 17502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "title": "Ayarlar menüsü: boş durum tasarımını ekle",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2026-12-21",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 17601,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 17602,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 17603,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "title": "Profil sayfası: filtre seçeneklerini ekle",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-01-08",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 17701,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 17702,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 17703,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "title": "Dosya yükleme: filtre seçeneklerini ekle",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-01-27",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 17801,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 17802,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        },
+        {
+          "id": 17803,
+          "title": "Değişikliği geliştir",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "title": "Takvim görünümü: filtre seçeneklerini ekle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-01-04",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 180,
+      "title": "Ayarlar menüsü: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-02-11",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 18001,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 18002,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "title": "Ayarlar menüsü: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2027-01-24",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 18101,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 18102,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 18103,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "title": "Profil sayfası: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2026-12-15",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 183,
+      "title": "Ödeme formu: erişilebilirlik kontrolünü yap",
+      "assigneeId": 1,
+      "priority": "high",
+      "dueDate": "2027-01-27",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 18301,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 18302,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "title": "Dosya yükleme: boş durum tasarımını ekle",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2027-01-22",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 18401,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 18402,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 18403,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 18404,
+          "title": "Test et",
+          "isDone": false
+        },
+        {
+          "id": 18405,
+          "title": "Dokümanı güncelle",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "title": "Dosya yükleme: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-01-04",
+      "status": "in_progress",
+      "subtasks": []
+    },
+    {
+      "id": 186,
+      "title": "Dosya yükleme: hata mesajlarını düzenle",
+      "assigneeId": 4,
+      "priority": "medium",
+      "dueDate": "2026-12-17",
+      "status": "done",
+      "subtasks": []
+    },
+    {
+      "id": 187,
+      "title": "Rapor ekranı: boş durum tasarımını ekle",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-02-08",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 18701,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 18702,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 18703,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 18704,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "title": "Ödeme formu: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": null,
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 18801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 18802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "title": "Takvim görünümü: kullanıcı geri bildirimlerini incele",
+      "assigneeId": 2,
+      "priority": "low",
+      "dueDate": "2027-02-05",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 18901,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 18902,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 18903,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "title": "Kullanıcı listesi: mobil görünümü düzelt",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2027-01-06",
+      "status": "todo",
+      "subtasks": [
+        {
+          "id": 19001,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 19002,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 19003,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "title": "Giriş ekranı: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2027-01-03",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 192,
+      "title": "Rapor ekranı: erişilebilirlik kontrolünü yap",
+      "assigneeId": 3,
+      "priority": "low",
+      "dueDate": "2026-12-10",
+      "status": "done",
+      "subtasks": [
+        {
+          "id": 19201,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 19202,
+          "title": "Mevcut durumu incele",
+          "isDone": true
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "title": "Ayarlar menüsü: hata mesajlarını düzenle",
+      "assigneeId": 4,
+      "priority": "low",
+      "dueDate": "2027-01-02",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 194,
+      "title": "Giriş ekranı: testlerini yaz",
+      "assigneeId": 3,
+      "priority": "high",
+      "dueDate": "2026-12-24",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 195,
+      "title": "Takvim görünümü: yükleme süresini iyileştir",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2026-12-29",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 19501,
+          "title": "Gereksinimi netleştir",
+          "isDone": true
+        },
+        {
+          "id": 19502,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 19503,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "title": "Ayarlar menüsü: filtre seçeneklerini ekle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2027-02-14",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 19601,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 19602,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        },
+        {
+          "id": 19603,
+          "title": "Değişikliği geliştir",
+          "isDone": false
+        },
+        {
+          "id": 19604,
+          "title": "Test et",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "title": "Giriş ekranı: testlerini yaz",
+      "assigneeId": 4,
+      "priority": "high",
+      "dueDate": "2026-12-11",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 198,
+      "title": "Bildirim listesi: hata mesajlarını düzenle",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2026-12-09",
+      "status": "in_progress",
+      "subtasks": [
+        {
+          "id": 19801,
+          "title": "Gereksinimi netleştir",
+          "isDone": false
+        },
+        {
+          "id": 19802,
+          "title": "Mevcut durumu incele",
+          "isDone": false
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "title": "Profil sayfası: kod tekrarını azalt",
+      "assigneeId": 1,
+      "priority": "medium",
+      "dueDate": "2027-01-30",
+      "status": "todo",
+      "subtasks": []
+    },
+    {
+      "id": 200,
+      "title": "Bildirim listesi: filtre seçeneklerini ekle",
+      "assigneeId": 2,
+      "priority": "medium",
+      "dueDate": "2026-12-21",
+      "status": "done",
+      "subtasks": []
+    }
+  ]
+}
