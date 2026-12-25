@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { EMPTY_FILTERS, filterTasks } from '../filters'
 import { STATUSES, STATUS_LABELS } from '../labels'
 import type { NewTask } from '../newTask'
@@ -20,11 +21,17 @@ interface BoardProps {
 
 export function Board({ tasks, users, onToggleSubtask, onChangeStatus, onAddTask }: BoardProps) {
   const [filters, setFilters] = useState(EMPTY_FILTERS)
+  // Telefonda yalnızca bu sütun görünür, geniş ekranda üçü yan yanadır.
+  const [activeStatus, setActiveStatus] = useState<Status>('todo')
   const [isFormOpen, setIsFormOpen] = useState(false)
   const [notice, setNotice] = useState('')
   const newTaskButtonRef = useRef<HTMLButtonElement>(null)
 
   const visibleTasks = filterTasks(tasks, filters).sort(compareByDueDate)
+  const columns = STATUSES.map((status) => ({
+    status,
+    tasks: visibleTasks.filter((task) => task.status === status),
+  }))
 
   useEffect(() => {
     if (notice === '') return
@@ -46,7 +53,13 @@ export function Board({ tasks, users, onToggleSubtask, onChangeStatus, onAddTask
       return
     }
 
-    onChangeStatus(task.id, nextStatus)
+    const usesKeyboard = document.activeElement?.matches(':focus-visible')
+
+    // flushSync: kart yeni sütunda hemen oluşur, böylece aşağıda odaklanabiliriz.
+    flushSync(() => onChangeStatus(task.id, nextStatus))
+    // Kart eski yerinden kalkınca klavye kullanan kişi yerini kaybetmesin.
+    if (usesKeyboard) document.getElementById(`task-${task.id}`)?.focus()
+
     setNotice(`“${task.title}” ${STATUS_LABELS[nextStatus]} sütununa taşındı.`)
   }
 
@@ -59,6 +72,7 @@ export function Board({ tasks, users, onToggleSubtask, onChangeStatus, onAddTask
     onAddTask(newTask)
     // Açık bir filtre yeni görevi gizleyebilir.
     setFilters(EMPTY_FILTERS)
+    setActiveStatus('todo')
     setNotice(`“${newTask.title}” To Do sütununa eklendi.`)
     closeForm()
   }
@@ -87,18 +101,33 @@ export function Board({ tasks, users, onToggleSubtask, onChangeStatus, onAddTask
           </button>
         </div>
       ) : (
-        <div className="columns">
-          {STATUSES.map((status) => {
-            const columnTasks = visibleTasks.filter((task) => task.status === status)
+        <>
+          <div className="column-switch" role="group" aria-label="Gösterilen sütun">
+            {columns.map((column) => (
+              <button
+                key={column.status}
+                type="button"
+                aria-pressed={column.status === activeStatus}
+                onClick={() => setActiveStatus(column.status)}
+              >
+                {STATUS_LABELS[column.status]} ({column.tasks.length})
+              </button>
+            ))}
+          </div>
 
-            return (
-              <section key={status} className="column" aria-labelledby={`column-${status}`}>
-                <h2 id={`column-${status}`}>
-                  {STATUS_LABELS[status]} ({columnTasks.length})
+          <div className="columns">
+            {columns.map((column) => (
+              <section
+                key={column.status}
+                className={column.status === activeStatus ? 'column column-active' : 'column'}
+                aria-labelledby={`column-${column.status}`}
+              >
+                <h2 id={`column-${column.status}`}>
+                  {STATUS_LABELS[column.status]} ({column.tasks.length})
                 </h2>
-                {columnTasks.length === 0 && <p className="column-empty">Bu sütunda görev yok.</p>}
+                {column.tasks.length === 0 && <p className="column-empty">Bu sütunda görev yok.</p>}
                 <ul className="cards">
-                  {columnTasks.map((task) => (
+                  {column.tasks.map((task) => (
                     <TaskCard
                       key={task.id}
                       task={task}
@@ -109,9 +138,9 @@ export function Board({ tasks, users, onToggleSubtask, onChangeStatus, onAddTask
                   ))}
                 </ul>
               </section>
-            )
-          })}
-        </div>
+            ))}
+          </div>
+        </>
       )}
 
       {/* Ekran okuyucu değişikliği duyurabilsin diye kutu her zaman sayfada durur. */}

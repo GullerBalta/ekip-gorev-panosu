@@ -18,7 +18,7 @@ export function TaskCard({ task, assigneeName, onToggleSubtask, onMove }: TaskCa
   const reasonId = `block-reason-${task.id}`
 
   return (
-    <li className={overdue ? 'card card-overdue' : 'card'}>
+    <li id={`task-${task.id}`} tabIndex={-1} className={overdue ? 'card card-overdue' : 'card'}>
       <h3 className="card-title">{task.title}</h3>
 
       <p className="card-info">

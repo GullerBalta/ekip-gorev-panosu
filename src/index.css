@@ -83,6 +83,10 @@ button:hover {
 }
 
 /* Sütunlar */
+.column-switch {
+  display: none;
+}
+
 .columns {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -120,6 +124,8 @@ button:hover {
 
 /* Görev kartı */
 .card {
+  /* Klavyeyle gidilen kart, yapışkan başlığın veya bildirimin altında kalmasın. */
+  scroll-margin: 56px 0 80px;
   min-width: 0;
   padding: 12px;
   background: #fff;
@@ -282,4 +288,62 @@ button:hover {
 
 .notice:empty {
   padding: 0;
+}
+
+/* Telefon: üç sütun sığmadığı için tek sütun gösterilir, diğerlerine düğmelerle geçilir. */
+@media (max-width: 767px) {
+  main {
+    padding: 16px 12px;
+  }
+
+  .filters .field:first-child {
+    flex-basis: 100%;
+  }
+
+  .column-switch {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    gap: 6px;
+    margin: 0 -12px 12px;
+    padding: 8px 12px;
+    background: #f4f5f7;
+  }
+
+  .column-switch button {
+    flex: 1 1 auto;
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 0.875rem;
+    color: #1f2933;
+    background: #cbd2d9;
+  }
+
+  .column-switch button[aria-pressed='true'] {
+    color: #fff;
+    background: #1d4ed8;
+  }
+
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .column:not(.column-active) {
+    display: none;
+  }
+
+  .column h2 {
+    position: static;
+  }
+
+  .move-button,
+  .subtasks summary,
+  .subtasks label {
+    min-height: 44px;
+  }
+
+  .subtasks summary {
+    padding: 12px 0;
+  }
 }
