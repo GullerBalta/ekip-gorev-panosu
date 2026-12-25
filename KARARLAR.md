@@ -23,7 +23,7 @@
 
 ## 4. Durum yönetimi için ek kütüphane yok
 
-- **Karar:** Görevler `useBoard` hook'unda, filtreler ve form `Board` içinde `useState` ile tutuluyor.
+- **Karar:** Görevler `useBoard` hook'unda; filtreler, form ve kayıt durumları `Board` içinde `useState` ile tutuluyor.
 - **Neden:** Tek sayfa var ve görevleri yalnızca pano kullanıyor. Veri en fazla iki bileşen aşağıya iniyor.
 - **Alternatif:** Redux veya Zustand.
 - **Bedeli:** Yeni sayfalar eklenirse veriyi paylaşmak için bu yapıyı değiştirmek gerekir.
@@ -37,14 +37,19 @@
 
 ## Düşünme sorusu: "kaydedilemedi"
 
-**1. Mehmet ekranda ne görmeli?** Kart eski sütununa, In Progress'e dönmeli. "Görev kaydedilemedi, In Progress sütununa geri alındı" gibi bir mesaj ve "Tekrar dene" düğmesi görünmeli. Kart Done'da kalsaydı Mehmet işin kaydedildiğini sanırdı. Sessizce geri dönseydi de nedenini anlamazdı.
+**1. Mehmet ekranda ne görmeli?** Kart eski sütununa, In Progress'e dönmeli. Üzerinde "Kaydedilemedi, görev geri alındı" yazısı ve "Tekrar dene" düğmesi görünmeli. Kart Done'da kalsaydı Mehmet işin kaydedildiğini sanırdı. Sessizce geri dönseydi de nedenini anlamazdı.
 
-**2. Kodumda nasıl yönetirdim?** Bunu kodlamadım, yaklaşımım şu olurdu:
+**2. Kodumda nasıl yönettim?** Bu davranışı kodladım:
 
-- `boardService.ts` dosyasına `saveStatus(taskId, status)` eklerdim.
-- `useBoard` içindeki `changeStatus` önce eski durumu saklar, kartı hemen taşır, sonra `saveStatus` çağırırdı.
-- Hata gelirse yalnızca o görevi eski durumuna döndürürdüm. Bütün listeyi geri yüklemek, o 2 saniyede yapılan diğer değişiklikleri de silerdi.
-- Kayıt sürerken o kartın düğmesini kapatırdım, böylece aynı görev için iki istek karışmazdı.
+- `Board` içindeki `handleMove` kartı hemen taşıyor, sonra `boardService.ts` içindeki `saveStatus` fonksiyonunu çağırıyor.
+- Hata gelirse yalnızca o görevin durumu eski hâline dönüyor. Bütün listeyi geri yüklemek, beklerken yapılan diğer değişiklikleri de silerdi.
+- Kayıt sürerken kartta "Kaydediliyor…" yazıyor ve o kart yeniden taşınamıyor. Böylece aynı görev için iki istek karışmıyor.
+
+## Ek özellik: başarısız kaydı geri alma
+
+- **Neden ekledim:** Kartın beklemeden taşınması hızlı hissettiriyor, ama kayıt başarısız olursa ekran yanlış bilgi gösterir. Bu özellik ekranı sunucuyla uyumlu tutuyor.
+- **Ne kazandırdı:** Kullanıcı hangi görevin kaydedilmediğini kartın üzerinde görüyor ve oradan tekrar deneyebiliyor. Davranış otomatik testle de kontrol ediliyor.
+- **Bedeli:** Yalnızca görev taşımayı kapsıyor. Alt görev işaretleme ve yeni görev ekleme sunucuya kaydedilmiş gibi davranmıyor.
 
 ## Belgede belirtilmeyen durumlar
 

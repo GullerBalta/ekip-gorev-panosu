@@ -2,6 +2,8 @@
 
 Küçük bir yazılım ekibinin görevlerini To Do, In Progress ve Done sütunlarında takip ettiği pano. React, TypeScript ve Vite ile geliştirildi.
 
+Bu, React ile geliştirdiğim ilk proje.
+
 Teknik kararlar ve nedenleri: [KARARLAR.md](KARARLAR.md)
 
 ## Ekran görüntüleri
@@ -32,11 +34,17 @@ npm run dev
 
 Uygulama http://localhost:5173 adresinde açılır. Yapılan değişiklikler sayfa yenilenince kaybolur.
 
-## Hata durumunu görme
+## Hata durumlarını görme
 
-Adresin sonuna `?hata=1` ekleyin: http://localhost:5173/?hata=1
+**Yükleme hatası:** http://localhost:5173/?hata=1
 
-"Tekrar dene" düğmesi görevleri yeniden yüklemeyi dener. Adreste `?hata=1` durduğu sürece hata tekrarlanır; normal panoya dönmek için bu kısmı silin.
+Görevler yüklenmez, hata mesajı ve "Tekrar dene" düğmesi görünür.
+
+**Kaydetme hatası:** http://localhost:5173/?hata=kayit
+
+Bir görevi taşıyın. Kart hemen yer değiştirir, yaklaşık 1 saniye sonra eski sütununa döner ve nedeni kartın üzerinde yazar.
+
+Adreste `?hata=...` durduğu sürece "Tekrar dene" de hata verir. Normal panoya dönmek için bu kısmı silin.
 
 ## Testler
 
@@ -47,5 +55,3 @@ npm test
 ## Klavyeyle kullanım
 
 `Tab` ile ilerlenir, düğmelerde `Enter`, alt görev kutularında `Boşluk` kullanılır. Klavyeyle taşınan görevde odak, kartla birlikte yeni sütuna geçer.
-
-Bu, React ile geliştirdiğim ilk proje.
