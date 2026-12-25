@@ -1,21 +1,38 @@
 import { formatDate, getToday } from '../dates'
 import { MOVE_LABELS, PRIORITY_LABELS } from '../labels'
 import { getMoveBlockReason, getNextStatus, isOverdue } from '../taskRules'
-import type { Task } from '../types'
+import type { SaveState, Task } from '../types'
 
 interface TaskCardProps {
   task: Task
   assigneeName: string
+  saveState?: SaveState
   onToggleSubtask: (taskId: number, subtaskId: number) => void
   onMove: (task: Task) => void
 }
 
-export function TaskCard({ task, assigneeName, onToggleSubtask, onMove }: TaskCardProps) {
+// Taşıma düğmesinin yanında yazan açıklama.
+function getMoveMessage(blockReason: string | null, saveState?: SaveState) {
+  if (saveState === 'saving') return 'Kaydediliyor…'
+  if (blockReason) return blockReason
+  if (saveState === 'failed') return 'Kaydedilemedi, görev geri alındı'
+  return null
+}
+
+export function TaskCard({
+  task,
+  assigneeName,
+  saveState,
+  onToggleSubtask,
+  onMove,
+}: TaskCardProps) {
   const overdue = isOverdue(task, getToday())
   const doneCount = task.subtasks.filter((subtask) => subtask.isDone).length
   const nextStatus = getNextStatus(task.status)
   const blockReason = getMoveBlockReason(task)
-  const reasonId = `block-reason-${task.id}`
+  const moveMessage = getMoveMessage(blockReason, saveState)
+  const moveMessageId = `move-message-${task.id}`
+  const canRetry = saveState === 'failed' && blockReason === null
 
   return (
     <li id={`task-${task.id}`} tabIndex={-1} className={overdue ? 'card card-overdue' : 'card'}>
@@ -52,20 +69,26 @@ export function TaskCard({ task, assigneeName, onToggleSubtask, onMove }: TaskCa
         </details>
       )}
 
-      {nextStatus && (
+      {(nextStatus || moveMessage) && (
         <div className="card-move">
           {/* disabled yerine aria-disabled: klavyeyle düğmeye gelen kişi nedenini öğrenebilsin. */}
-          <button
-            type="button"
-            className="move-button"
-            aria-label={`${MOVE_LABELS[nextStatus]}: ${task.title}`}
-            aria-disabled={blockReason !== null}
-            aria-describedby={blockReason ? reasonId : undefined}
-            onClick={() => onMove(task)}
-          >
-            {MOVE_LABELS[nextStatus]}
-          </button>
-          {blockReason && <span id={reasonId}>{blockReason}</span>}
+          {nextStatus && (
+            <button
+              type="button"
+              className="move-button"
+              aria-label={`${canRetry ? 'Tekrar dene' : MOVE_LABELS[nextStatus]}: ${task.title}`}
+              aria-disabled={blockReason !== null || saveState === 'saving'}
+              aria-describedby={moveMessage ? moveMessageId : undefined}
+              onClick={() => onMove(task)}
+            >
+              {canRetry ? 'Tekrar dene' : MOVE_LABELS[nextStatus]}
+            </button>
+          )}
+          {moveMessage && (
+            <span id={moveMessageId} className={canRetry ? 'save-error' : undefined}>
+              {moveMessage}
+            </span>
+          )}
         </div>
       )}
     </li>

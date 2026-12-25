@@ -25,6 +25,9 @@ export interface Task {
   subtasks: SubTask[]
 }
 
+// Taşınan görevin sunucuya kaydı: sürüyor veya başarısız oldu.
+export type SaveState = 'saving' | 'failed'
+
 export interface BoardData {
   users: User[]
   tasks: Task[]

@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import App from './App'
 import { getToday } from './dates'
-import { loadBoard } from './services/boardService'
+import { loadBoard, saveStatus } from './services/boardService'
 import type { BoardData } from './types'
 
 // Gerçek servis yerine küçük ve değişmeyen bir veri kullanılır, testler 1 saniye beklemez.
@@ -44,6 +44,30 @@ it('alt görev bitmeden görev Done sütununa taşınmaz, bitince taşınır', a
 
   await user.click(screen.getByLabelText('Taslak'))
   await user.click(screen.getByRole('button', { name: /Done'a taşı/ }))
+  expect(getColumn(/Done/).getByText('Rapor yaz')).toBeTruthy()
+})
+
+it('kayıt başarısız olursa kart eski sütununa döner ve tekrar denenebilir', async () => {
+  let failSave = () => {}
+  vi.mocked(saveStatus).mockReturnValueOnce(
+    new Promise((_resolve, reject) => {
+      failSave = () => reject(new Error('Bağlantı yok'))
+    }),
+  )
+  const user = userEvent.setup()
+  render(<App />)
+
+  await user.click(await screen.findByLabelText('Taslak'))
+  await user.click(screen.getByRole('button', { name: /Done'a taşı/ }))
+  // Sunucudan cevap gelmeden kart Done sütununda görünür.
+  expect(getColumn(/Done/).getByText('Rapor yaz')).toBeTruthy()
+
+  failSave()
+  const retryButton = await screen.findByRole('button', { name: /Tekrar dene/ })
+  expect(getColumn(/In Progress/).getByText('Rapor yaz')).toBeTruthy()
+  expect(screen.getByText(/kaydedilemedi, In Progress sütununa geri alındı/)).toBeTruthy()
+
+  await user.click(retryButton)
   expect(getColumn(/Done/).getByText('Rapor yaz')).toBeTruthy()
 })
 

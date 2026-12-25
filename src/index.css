@@ -347,3 +347,7 @@ button:hover {
     padding: 12px 0;
   }
 }
+.save-error {
+  font-weight: 600;
+  color: #b91c1c;
+}
